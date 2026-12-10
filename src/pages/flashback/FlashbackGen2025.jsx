@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
-import Silk from "../components/Silk";
+import Navbar from "../../components/Navbar";
+import Footer from "../../components/Footer";
+import Silk from "../../components/backgrounds/Silk";
 
 const statistiques = {
   messagesCpt: "49 765",

@@ -18,7 +18,6 @@ function Navbar() {
               </svg>
             </a>
 
-            {/* --- menu nav sur tel --- */}
             <div className="md:hidden">
               <button className="text-gray-400 hover:text-gray-300" onClick={() => setOpen(!open)}>
                 {!open && (
@@ -46,6 +45,10 @@ function Navbar() {
 
               <li className="text-gray-300 hover:text-gray-400">
                 <Link to="/Flashback" onClick={() => setOpen(false)}>Flashback</Link>
+              </li>
+
+              <li className="text-gray-300 hover:text-gray-400">
+                <Link to="/Awards" onClick={() => setOpen(false)}>Awards</Link>
               </li>
 
               <li className="text-gray-300 hover:text-gray-400">
