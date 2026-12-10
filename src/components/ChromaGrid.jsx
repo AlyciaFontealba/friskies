@@ -302,7 +302,11 @@ export const ChromaGrid = ({
                 }}
               >
                 {item.media ? (
-                  <div className="absolute inset-0" aria-hidden="true">
+                  <div
+                    className={`absolute inset-0 [filter:var(--chroma-media-filter)] ${spotlight ? '' : 'transition-[filter] duration-300 group-hover:[filter:none]'}`}
+                    aria-hidden="true"
+                    style={{ '--chroma-media-filter': 'grayscale(var(--chroma-gray)) brightness(calc(1 - var(--chroma-dim)))' }}
+                  >
                     {item.media}
                   </div>
                 ) : (

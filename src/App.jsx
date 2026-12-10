@@ -11,7 +11,8 @@ import FlashbackGen2025 from "./pages/flashback/FlashbackGen2025"
 import FlashbackPerso2025 from "./pages/flashback/FlashbackPerso2025"
 import FlashbackInfo from "./pages/flashback/FlashbackInfo"
 import TravauxFlashback from "./pages/flashback/TravauxFlashback"
-import Awards from "./pages/Awards"
+import Awards from "./pages/awards/Awards"
+import Awards2026 from "./pages/awards/Awards2026"
 
 
 function App() {
@@ -30,6 +31,7 @@ function App() {
         <Route path="/FlashbackInfo" element={<FlashbackInfo/>}/>
         <Route path="/TravauxFlashback" element={<TravauxFlashback/>}/>
         <Route path="/Awards" element={<Awards/>}/>
+        <Route path="/Awards2026" element={<Awards2026/>}/>
       </Routes>
     </Router>
   );
